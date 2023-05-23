@@ -22,6 +22,7 @@ This function stops speed test:
 
 `SpeedCheckerPlugin.stopTest()`
 
+<!--
 ## Background test
 
 This function will enable/disable background network test:
@@ -31,6 +32,7 @@ This function will enable/disable background network test:
 This function will receive background network test status:
 
 `SpeedCheckerPlugin.isBackgroundNetworkTesting(callback)` 
+-->
 
 ## SpeedTest result
 
