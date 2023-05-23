@@ -20,6 +20,16 @@ This function stops speed test:
 
 `SpeedCheckerPlugin.stopTest()`
 
+## Background test
+
+This function will enable/disable background network test:
+
+`SpeedCheckerPlugin.setBackgroundNetworkTesting(boolean isEnabled)`
+
+This function will receive background network test status:
+
+`SpeedCheckerPlugin.isBackgroundNetworkTesting(callback)` 
+
 ## SpeedTest result
 
 In order to receive speed test results, listen events from SpeedCheckerPlugin and all variables you need to store speed test results. Plugin supports the following speed test result parameters:
