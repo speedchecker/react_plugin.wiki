@@ -6,6 +6,7 @@ This function starts speed test:
 
 `SpeedCheckerPlugin.startTest()`
 
+<--
 This function starts speed test with custom server:
 
 `SpeedCheckerPlugin.startTestWithCustomServer(String domain, String downloadFolderPath, String uploadFolderPath, String city, String country, String countryCode, int id)`
@@ -13,6 +14,7 @@ This function starts speed test with custom server:
 This function starts speed test with SSE enabled:
 
 `SpeedCheckerPlugin.startTestWithSSE(boolean isEnabled)`
+-->
 
 ## SpeedTest stop
 
